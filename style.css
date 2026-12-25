@@ -1,0 +1,57 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #e0f2fe);
+}
+.calculadora {
+  width: min(100%, 360px);
+  background: #111827;
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 0 24px 60px rgba(17, 24, 39, 0.35);
+}
+.visor {
+  background: #1f2937;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
+  text-align: right;
+  overflow: hidden;
+}
+.historico { min-height: 24px; color: #9ca3af; font-size: 1rem; white-space: nowrap; }
+.resultado {
+  display: block;
+  color: #f9fafb;
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1.15;
+  word-break: break-all;
+}
+.teclas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+button {
+  border: 0;
+  border-radius: 16px;
+  padding: 18px 0;
+  font-size: 1.35rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: #374151;
+  color: #f9fafb;
+  transition: filter 0.15s ease, transform 0.05s ease;
+}
+button:hover { filter: brightness(1.2); }
+button:active { transform: scale(0.97); }
+button:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; }
+.acao { background: #4b5563; color: #fde68a; }
+.operador { background: #1d4ed8; }
+.igual { background: #16a34a; }
+.zero { grid-column: span 2; }
+@media (max-width: 380px) {
+  button { padding: 15px 0; font-size: 1.2rem; }
+  .resultado { font-size: 2.2rem; }
+}
