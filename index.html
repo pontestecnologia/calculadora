@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="calculadora" aria-label="Calculadora">
+<div class="visor">
+<div id="historico" class="historico" aria-hidden="true"></div>
+<output id="resultado" class="resultado" aria-live="polite">0</output>
+</div>
+<div class="teclas">
+<button type="button" class="acao" data-acao="limpar" aria-label="Limpar tudo">C</button>
+<button type="button" class="acao" data-acao="apagar" aria-label="Apagar último dígito">⌫</button>
+<button type="button" class="acao" data-acao="porcentagem" aria-label="Porcentagem">%</button>
+<button type="button" class="operador" data-operador="/" aria-label="Dividir">÷</button>
+<button type="button" data-numero="7">7</button>
+<button type="button" data-numero="8">8</button>
+<button type="button" data-numero="9">9</button>
+<button type="button" class="operador" data-operador="*" aria-label="Multiplicar">×</button>
+<button type="button" data-numero="4">4</button>
+<button type="button" data-numero="5">5</button>
+<button type="button" data-numero="6">6</button>
+<button type="button" class="operador" data-operador="-" aria-label="Subtrair">−</button>
+<button type="button" data-numero="1">1</button>
+<button type="button" data-numero="2">2</button>
+<button type="button" data-numero="3">3</button>
+<button type="button" class="operador" data-operador="+" aria-label="Somar">+</button>
+<button type="button" class="zero" data-numero="0">0</button>
+<button type="button" data-acao="decimal" aria-label="Ponto decimal">,</button>
+<button type="button" class="igual" data-acao="igual" aria-label="Igual">=</button>
+</div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
